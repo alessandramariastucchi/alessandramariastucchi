@@ -1,4 +1,4 @@
-# Alessandra | Software Development & Backend Development
+# Alessandra Maria Stucchi | Software Developer
 
 Hi! I'm Alessandra, a Software Development student based in Spain, currently building my skills in backend development, databases, and web technologies.
 
