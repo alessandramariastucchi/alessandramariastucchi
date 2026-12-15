@@ -1,16 +1,55 @@
-## Hi there 👋
+# Alessandra | Software Development & Backend Development
 
-<!--
-**alessandrastucchi3-boop/alessandrastucchi3-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm Alessandra, a Software Development student based in Spain, currently building my skills in backend development, databases, and web technologies.
 
-Here are some ideas to get you started:
+I'm passionate about technology, problem-solving, and creating practical solutions through code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+- 🎓 Currently studying Higher Vocational Training in Web Application Development (DAW).
+- 💻 Focused on backend development and database management.
+- 🗄️ Learning and working with Java, SQL, and MySQL.
+- 🌐 Exploring web technologies and software development.
+- 🚀 Building personal projects to develop my programming skills and gain practical experience.
+
+### Technical Skills
+
+**Programming Languages**
+- Java
+- JavaScript
+- HTML5
+- CSS3
+
+**Databases**
+- MySQL
+- SQL
+- Database design and management
+
+**Tools & Technologies**
+- Git & GitHub
+- NetBeans
+- Visual Studio Code
+
+### Current Focus
+
+I'm currently focusing on:
+
+- Backend development with Java.
+- SQL and relational database management.
+- Writing clean, structured, and maintainable code.
+- Developing full-stack web application skills.
+
+### Projects
+
+This GitHub profile showcases my learning journey, programming exercises, and personal software development projects.
+
+I'm continuously working on improving my technical skills and building projects that demonstrate my progress as a developer.
+
+### Connect with Me
+
+- GitHub: https://github.com/alessandrastucchi3-boop
+- LinkedIn: https://www.linkedin.com/in/alessandra-maria-stucchi-b53581263/
+
+---
+
+*Always learning, building, and improving.*
