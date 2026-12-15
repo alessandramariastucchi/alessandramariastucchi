@@ -47,7 +47,7 @@ I'm continuously working on improving my technical skills and building projects 
 
 ### Connect with Me
 
-- GitHub: https://github.com/alessandrastucchi3-boop
+- GitHub: https://github.com/alessandramariastucchi
 - LinkedIn: https://www.linkedin.com/in/alessandra-maria-stucchi-b53581263/
 
 ---
